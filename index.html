@@ -1,0 +1,372 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walimatul Urus | Hazri & Ain</title>
+  <meta name="description" content="Celebrate the luxury wedding of Hazri & Ain with an elegant digital invitation, gallery, RSVP, countdown, and event details." />
+  <meta property="og:title" content="Walimatul Urus | Hazri & Ain" />
+  <meta property="og:description" content="Join us for a premium wedding celebration of Hazri & Ain. Explore the event details, venue, RSVP, and wishes in a luxury invitation experience." />
+  <meta property="og:image" content="images/hero-bg.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <div class="loading-screen" id="loadingScreen" role="status" aria-live="polite">
+    <div class="loading-inner animate-fade-in">
+      <img src="images/logo.png" alt="Wedding monogram logo" class="loading-logo" />
+      <h1>Walimatul Urus</h1>
+      <p class="loading-copy">A luxury celebration of love, family, and blessing.</p>
+      <div class="loading-dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#cover" class="brand">
+        <img src="images/logo.png" alt="Wedding logo" />
+        <span>Hazri & Ain</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#cover">Cover</a></li>
+          <li><a href="#hero">Hero</a></li>
+          <li><a href="#couple">Bride & Groom</a></li>
+          <li><a href="#countdown">Countdown</a></li>
+          <li><a href="#details">Event</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#rsvp">RSVP</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cover-section" id="cover">
+      <div class="cover-decor">
+        <img src="images/flower-top.png" alt="Floral decoration" aria-hidden="true" class="flower-top" />
+        <img src="images/flower-bottom.png" alt="Floral decoration" aria-hidden="true" class="flower-bottom" />
+      </div>
+      <div class="container cover-panel animate-fade-up">
+        <p class="cover-intro">Bismillahirrahmanirrahim</p>
+        <h2 class="cover-heading">Walimatul Urus</h2>
+        <h1 class="cover-names">Muhammad Hazri <span>&</span> Nur Ain Syafiqah</h1>
+        <p class="cover-date">20 December 2026</p>
+        <p class="cover-guest">Kepada para tetamu yang dihormati</p>
+        <button class="button primary-button" id="openInvitation">Buka Jemputan</button>
+      </div>
+    </section>
+
+    <section class="hero-section" id="hero">
+      <div class="hero-background" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-panel animate-fade-in">
+        <p class="hero-verse">"And of His signs is that He created for you mates that you may find tranquillity in them."</p>
+        <h3 class="hero-event">Walimatul Urus</h3>
+        <h1 class="hero-couple">Hazri <span>&</span> Ain</h1>
+        <p class="hero-date">Saturday, 20 December 2026</p>
+        <div class="hero-divider"></div>
+        <a href="#couple" class="scroll-link" aria-label="Scroll to Bride and Groom">Scroll Down</a>
+      </div>
+    </section>
+
+    <section class="section-block" id="couple">
+      <div class="container section-header">
+        <p class="eyebrow">Bride & Groom</p>
+        <h2>Meet the Couple</h2>
+        <p class="section-copy">Two hearts, one journey. Discover the couple and their cherished families.</p>
+      </div>
+      <div class="container couple-grid">
+        <article class="profile-card animate-fade-up">
+          <div class="profile-photo">
+            <img src="images/bride.jpg" alt="Bride portrait" loading="lazy" />
+          </div>
+          <div class="profile-copy">
+            <span class="profile-label">Bride</span>
+            <h3>Nur Ain Syafiqah</h3>
+            <p class="family-title">Puteri kepada</p>
+            <p>Encik Ahmad & Puan Farah</p>
+          </div>
+        </article>
+        <article class="profile-card animate-fade-up">
+          <div class="profile-photo">
+            <img src="images/groom.jpg" alt="Groom portrait" loading="lazy" />
+          </div>
+          <div class="profile-copy">
+            <span class="profile-label">Groom</span>
+            <h3>Muhammad Hazri Halimi</h3>
+            <p class="family-title">Putera kepada</p>
+            <p>Encik Harun & Puan Siti</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block countdown-section" id="countdown">
+      <div class="container section-header">
+        <p class="eyebrow">Save the Date</p>
+        <h2>Countdown to Love</h2>
+        <p class="section-copy">The celebration draws near. Follow each moment as the day approaches.</p>
+      </div>
+      <div class="container countdown-grid" aria-live="polite">
+        <div class="count-card animate-fade-up">
+          <span class="count-value" id="days">00</span>
+          <span class="count-label">Days</span>
+        </div>
+        <div class="count-card animate-fade-up">
+          <span class="count-value" id="hours">00</span>
+          <span class="count-label">Hours</span>
+        </div>
+        <div class="count-card animate-fade-up">
+          <span class="count-value" id="minutes">00</span>
+          <span class="count-label">Minutes</span>
+        </div>
+        <div class="count-card animate-fade-up">
+          <span class="count-value" id="seconds">00</span>
+          <span class="count-label">Seconds</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="details">
+      <div class="container section-header">
+        <p class="eyebrow">Event Details</p>
+        <h2>Akad & Reception</h2>
+        <p class="section-copy">Join us for a meaningful ceremony followed by an elegant reception celebration.</p>
+      </div>
+      <div class="container detail-grid">
+        <article class="event-card animate-fade-up">
+          <span class="event-pill">Akad Nikah</span>
+          <h3>20 December 2026</h3>
+          <p class="event-time">09:00 AM</p>
+          <p class="event-location">Masjid Kristal, Kuala Terengganu</p>
+          <p class="event-dress">Dress Code: Traditional</p>
+        </article>
+        <article class="event-card animate-fade-up">
+          <span class="event-pill">Reception</span>
+          <h3>20 December 2026</h3>
+          <p class="event-time">11:30 AM</p>
+          <p class="event-location">Dewan Seri Gemilang, Kuala Terengganu</p>
+          <p class="event-dress">Dress Code: Elegant</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block timeline-section" id="timeline">
+      <div class="container section-header">
+        <p class="eyebrow">Timeline</p>
+        <h2>Wedding Day Flow</h2>
+        <p class="section-copy">A graceful schedule of moments to help guests enjoy the day with calm and clarity.</p>
+      </div>
+      <div class="container timeline-grid">
+        <div class="timeline-card animate-fade-up">
+          <span class="timeline-time">08:30 AM</span>
+          <h3>Arrival</h3>
+          <p>Guests are welcomed with a warm greeting and floral ambiance.</p>
+        </div>
+        <div class="timeline-card animate-fade-up">
+          <span class="timeline-time">09:00 AM</span>
+          <h3>Akad Nikah</h3>
+          <p>The sacred ceremony begins, held with prayer and blessing.</p>
+        </div>
+        <div class="timeline-card animate-fade-up">
+          <span class="timeline-time">10:30 AM</span>
+          <h3>Photography</h3>
+          <p>Couple portraits and family photos in a refined setting.</p>
+        </div>
+        <div class="timeline-card animate-fade-up">
+          <span class="timeline-time">11:30 AM</span>
+          <h3>Reception</h3>
+          <p>Celebration continues with dining, speeches, and joyful fellowship.</p>
+        </div>
+        <div class="timeline-card animate-fade-up">
+          <span class="timeline-time">01:00 PM</span>
+          <h3>Cake Cutting</h3>
+          <p>A sweet ceremonial moment shared with loved ones.</p>
+        </div>
+        <div class="timeline-card animate-fade-up">
+          <span class="timeline-time">03:00 PM</span>
+          <h3>Farewell</h3>
+          <p>Guests give blessings as the couple begins their new journey.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block location-section" id="location">
+      <div class="container section-header">
+        <p class="eyebrow">Location</p>
+        <h2>Venue & Directions</h2>
+        <p class="section-copy">Find the ceremony and reception locations with a beautiful map and clear directions.</p>
+      </div>
+      <div class="container location-grid">
+        <article class="location-card animate-fade-up">
+          <h3>Wedding Venues</h3>
+          <p><strong>Akad Nikah:</strong> Masjid Kristal</p>
+          <p><strong>Reception:</strong> Dewan Seri Gemilang</p>
+          <p><strong>Address:</strong> Jalan Syahbandar, Kuala Terengganu, Malaysia</p>
+          <a href="https://www.google.com/maps" target="_blank" rel="noreferrer noopener" class="button secondary-button">Google Maps</a>
+        </article>
+        <div class="map-frame animate-fade-up">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15952.735005022302!2d103.11879982275711!3d5.328238569421122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b8f6026b1b4fe1%3A0x5d28c7bff18dc55f!2sKuala%20Terengganu%2C%20Malaysia!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Wedding venue map"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block gallery-section" id="gallery">
+      <div class="container section-header">
+        <p class="eyebrow">Gallery</p>
+        <h2>Moments of Romance</h2>
+        <p class="section-copy">A curated collection of warm, elegant moments captured for the celebration.</p>
+      </div>
+      <div class="container gallery-grid">
+        <button class="gallery-item animate-fade-up" type="button" data-image="images/gallery1.jpg" aria-label="Open gallery photo 1">
+          <img src="images/gallery1.jpg" alt="Couple portrait in floral setting" loading="lazy" />
+        </button>
+        <button class="gallery-item animate-fade-up" type="button" data-image="images/gallery2.jpg" aria-label="Open gallery photo 2">
+          <img src="images/gallery2.jpg" alt="Invitation detail with florals" loading="lazy" />
+        </button>
+        <button class="gallery-item animate-fade-up" type="button" data-image="images/gallery3.jpg" aria-label="Open gallery photo 3">
+          <img src="images/gallery3.jpg" alt="Couple silhouette at sunset" loading="lazy" />
+        </button>
+        <button class="gallery-item animate-fade-up" type="button" data-image="images/gallery4.jpg" aria-label="Open gallery photo 4">
+          <img src="images/gallery4.jpg" alt="Reception table arrangement" loading="lazy" />
+        </button>
+        <button class="gallery-item animate-fade-up" type="button" data-image="images/gallery5.jpg" aria-label="Open gallery photo 5">
+          <img src="images/gallery5.jpg" alt="Wedding ring close-up" loading="lazy" />
+        </button>
+        <button class="gallery-item animate-fade-up" type="button" data-image="images/gallery6.jpg" aria-label="Open gallery photo 6">
+          <img src="images/gallery6.jpg" alt="Luxury floral celebration" loading="lazy" />
+        </button>
+      </div>
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-backdrop"></div>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">×</button>
+        <img src="" alt="Expanded wedding image" id="lightboxImage" />
+      </div>
+    </section>
+
+    <section class="section-block rsvp-section" id="rsvp">
+      <div class="container section-header">
+        <p class="eyebrow">RSVP</p>
+        <h2>Kindly Respond</h2>
+        <p class="section-copy">Please let us know whether you will attend and share your warm wishes.</p>
+      </div>
+      <div class="container rsvp-grid">
+        <form class="rsvp-form animate-fade-up" id="rsvpForm" novalidate>
+          <div class="form-group">
+            <label for="guestName">Guest Name</label>
+            <input type="text" id="guestName" name="guestName" placeholder="Enter your full name" required />
+            <span class="field-error" id="nameError">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="phoneNumber">Phone Number</label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="+60 12 345 6789" required />
+            <span class="field-error" id="phoneError">Please enter a valid phone number.</span>
+          </div>
+          <div class="form-group">
+            <label for="attendance">Attendance</label>
+            <select id="attendance" name="attendance" required>
+              <option value="">Select attendance</option>
+              <option value="yes">Yes, I will attend</option>
+              <option value="no">Regretfully decline</option>
+            </select>
+            <span class="field-error" id="attendanceError">Please select your attendance.</span>
+          </div>
+          <div class="form-group">
+            <label for="guestCount">Number of Guests</label>
+            <input type="number" id="guestCount" name="guestCount" min="1" max="10" placeholder="1" required />
+            <span class="field-error" id="guestCountError">Please enter the number of guests.</span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Send your wishes..." required></textarea>
+            <span class="field-error" id="messageError">Please leave a message.</span>
+          </div>
+          <button type="submit" class="button primary-button">Submit RSVP</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+        <aside class="rsvp-note animate-fade-up">
+          <h3>Guest Notes</h3>
+          <p>Please confirm your attendance before 10 December 2026. Your presence brings joy to our special day.</p>
+          <div class="venue-note">
+            <span>Venue Reminder</span>
+            <p>Masjid Kristal & Dewan Seri Gemilang, Kuala Terengganu</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block wishes-section" id="wishes">
+      <div class="container section-header">
+        <p class="eyebrow">Wishes</p>
+        <h2>Messages from Loved Ones</h2>
+        <p class="section-copy">Heartfelt blessings and warm wishes shared by family and friends.</p>
+      </div>
+      <div class="container wishes-grid">
+        <article class="wish-card animate-fade-up">
+          <p>"May your marriage be filled with joy, love, and endless blessings."</p>
+          <span>— Aunty Farah</span>
+        </article>
+        <article class="wish-card animate-fade-up">
+          <p>"Wishing you a lifetime of beautiful memories and divine happiness."</p>
+          <span>— Encik Harun</span>
+        </article>
+        <article class="wish-card animate-fade-up">
+          <p>"May Allah bless your union with comfort, patience, and prosperity."</p>
+          <span>— Family Friend</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand animate-fade-up">
+        <img src="images/logo.png" alt="Wedding brand logo" />
+        <div>
+          <h3>Hazri & Ain</h3>
+          <p>Thank you for celebrating with us.</p>
+        </div>
+      </div>
+      <div class="footer-details animate-fade-up">
+        <p class="footer-verse">"And of His signs is that He created for you from yourselves mates that you may find tranquillity in them." <span>— Surah Ar-Rum 30:21</span></p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom animate-fade-up">
+      <p>&copy; 2026 Hazri & Ain. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="music-button" id="musicToggle" aria-label="Toggle background music">
+    <span class="music-icon"></span>
+  </button>
+  <audio id="backgroundAudio" src="audio/song.mp3" loop preload="auto"></audio>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
